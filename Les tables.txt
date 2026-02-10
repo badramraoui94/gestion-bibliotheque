@@ -1,0 +1,23 @@
+Livre:
+  id_livre INT
+  titre VARCHAR
+  auteur VARCHAR
+  ISBN VARCHAR
+  categorie VARCHAR
+  date_ajout DATE
+
+Lecteur:
+  id_lecteur INT
+  nom VARCHAR
+  prenom VARCHAR
+  email VARCHAR
+  mot_de_passe VARCHAR
+  role VARCHAR   (valeurs: administrateur, lecteur, bibliothécaire)
+
+Emprunt:
+  id_emp INT
+  id_lecteur INT
+  id_livre INT
+  date_emprunt DATE
+  date_retour DATE
+  date_retour_efféctive DATE
